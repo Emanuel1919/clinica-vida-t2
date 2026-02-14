@@ -1,0 +1,10 @@
+com\clinica\vida\repository\CitaRepository.class
+com\clinica\vida\repository\MedicoRepository.class
+com\clinica\vida\entity\Medico.class
+com\clinica\vida\entity\Paciente.class
+com\clinica\vida\service\CitaService.class
+com\clinica\vida\service\impl\CitaServiceImpl.class
+com\clinica\vida\controller\CitaController.class
+com\clinica\vida\ClinicaVidaT2Application.class
+com\clinica\vida\entity\Cita.class
+com\clinica\vida\repository\PacienteRepository.class

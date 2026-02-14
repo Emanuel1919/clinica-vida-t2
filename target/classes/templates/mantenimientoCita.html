@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Mantenimiento de Cita</title>
+</head>
+<body>
+<h2>Editar Cita</h2>
+<form th:action="@{/citas/actualizar}" th:object="${cita}" method="post">
+    <input type="hidden" th:field="*{idCita}" />
+    Fecha: <input type="text" th:field="*{fecha}" /><br/>
+    Costo: <input type="text" th:field="*{costo}" /><br/>
+    <button type="submit">Actualizar</button>
+</form>
+<p th:text="${mensaje}"></p>
+</body>
+</html>

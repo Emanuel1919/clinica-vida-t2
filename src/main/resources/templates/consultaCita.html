@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Consulta de Citas</title>
+</head>
+<body>
+<h2>Listado de Citas</h2>
+<table border="1">
+    <tr>
+        <th>Fecha</th>
+        <th>Paciente</th>
+        <th>Médico</th>
+        <th>Costo</th>
+        <th>Acciones</th>
+    </tr>
+    <tr th:each="cita : ${citas}">
+        <td th:text="${cita.fecha}"></td>
+        <!-- Protegemos para que no explote si paciente es null -->
+        <td th:text="${cita.paciente != null ? cita.paciente.nombres : 'Sin paciente'}"></td>
+        <!-- Protegemos para que no explote si médico es null -->
+        <td th:text="${cita.medico != null ? cita.medico.nombres : 'Sin médico'}"></td>
+        <td th:text="${cita.costo}"></td>
+        <td><a th:href="@{/citas/editar/{id}(id=${cita.idCita})}">Editar</a></td>
+    </tr>
+</table>
+</body>
+</html>
+
